@@ -12,13 +12,21 @@ function Footer() {
     });
   };
 
-  const instagramUrl =
+  const instagramGroupUrl =
     "https://www.instagram.com/globaliconrealtorsgroup?stkn=YTJ3b2g4dmpnd2Fl";
+
+  const instagramUrl =
+    "https://www.instagram.com/globaliconrealtor?stkn=MXdzMGl1NGp0Ym00dg==";
+
+  const emailUrl = "mailto:globaliconrealtorsgroup@gmail.com";
+
+  const youtubeUrl = "https://www.youtube.com/@globaliconrealtor";
 
   return (
     <footer className="bg-[#080808] text-white">
       <div className="mx-auto max-w-7xl px-5 py-16">
         <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+          {/* BRAND */}
           <div className="lg:col-span-2">
             <Link
               to="/"
@@ -36,26 +44,112 @@ function Footer() {
               acquire and explore exceptional property opportunities.
             </p>
 
-            <a
-              href={instagramUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-6 inline-flex items-center gap-3 text-sm text-white/60 transition hover:text-[#F29925]"
-            >
-              <SocialIcon
-                url={instagramUrl}
-                bgColor="#E4405F"
-                fgColor="#ffffff"
-                style={{
-                  width: 28,
-                  height: 28,
-                }}
-              />
+            {/* SOCIAL LINKS */}
+            <div className="mt-6 flex flex-wrap items-center gap-4">
+              {/* Instagram - Group */}
+              <a
+                href={instagramGroupUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Global Icon Realtors Group on Instagram"
+                title="Instagram"
+                className="transition hover:scale-105"
+              >
+                <SocialIcon
+                  url={instagramGroupUrl}
+                  bgColor="#E4405F"
+                  fgColor="#ffffff"
+                  style={{
+                    width: 32,
+                    height: 32,
+                  }}
+                />
+              </a>
 
-              <span>@globaliconrealtorsgroup</span>
-            </a>
+              {/* Instagram - Main */}
+              <a
+                href={instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Global Icon Realtor on Instagram"
+                title="Instagram"
+                className="transition hover:scale-105"
+              >
+                <SocialIcon
+                  url={instagramUrl}
+                  bgColor="#E4405F"
+                  fgColor="#ffffff"
+                  style={{
+                    width: 32,
+                    height: 32,
+                  }}
+                />
+              </a>
+
+              {/* YouTube */}
+              <a
+                href={youtubeUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Global Icon Realtor on YouTube"
+                title="YouTube"
+                className="transition hover:scale-105"
+              >
+                <SocialIcon
+                  url={youtubeUrl}
+                  bgColor="#FF0000"
+                  fgColor="#ffffff"
+                  style={{
+                    width: 32,
+                    height: 32,
+                  }}
+                />
+              </a>
+
+              {/* Email */}
+              <a
+                href={emailUrl}
+                aria-label="Email Global Icon Realtors"
+                title="Email"
+                className="flex h-8 w-8 items-center justify-center rounded-full bg-[#F29925] transition hover:scale-105 hover:bg-white"
+              >
+                <Mail
+                  size={17}
+                  className="text-black"
+                />
+              </a>
+            </div>
+
+            {/* SOCIAL / CONTACT TEXT */}
+            <div className="mt-4 flex flex-col gap-2 text-xs text-white/45">
+              <a
+                href={instagramUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition hover:text-[#F29925]"
+              >
+                @globaliconrealtor
+              </a>
+
+              <a
+                href={instagramGroupUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="transition hover:text-[#F29925]"
+              >
+                @globaliconrealtorsgroup
+              </a>
+
+              <a
+                href={emailUrl}
+                className="transition hover:text-[#F29925]"
+              >
+                globaliconrealtorsgroup@gmail.com
+              </a>
+            </div>
           </div>
 
+          {/* NAVIGATION */}
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#F29925]">
               Navigation
@@ -104,6 +198,7 @@ function Footer() {
             </div>
           </div>
 
+          {/* CONTACT */}
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.2em] text-[#F29925]">
               Contact
@@ -139,12 +234,39 @@ function Footer() {
                   className="mt-0.5 shrink-0 text-[#F29925]"
                 />
 
-                <span>Property enquiries</span>
+                <a
+                  href={emailUrl}
+                  className="transition hover:text-white"
+                >
+                  globaliconrealtorsgroup@gmail.com
+                </a>
+              </div>
+
+              <div className="flex gap-3 text-sm text-white/55">
+                <SocialIcon
+                  url={youtubeUrl}
+                  bgColor="#FF0000"
+                  fgColor="#ffffff"
+                  style={{
+                    width: 20,
+                    height: 20,
+                  }}
+                />
+
+                <a
+                  href={youtubeUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="transition hover:text-white"
+                >
+                  YouTube
+                </a>
               </div>
             </div>
           </div>
         </div>
 
+        {/* COPYRIGHT */}
         <div className="mt-14 border-t border-white/10 pt-6">
           <p className="text-[10px] text-white/30">
             © {new Date().getFullYear()} Global Icon Realtors. All rights

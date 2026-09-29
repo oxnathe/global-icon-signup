@@ -14,6 +14,7 @@ const navItems = [
   { label: "Properties", path: "/properties" },
   { label: "About", path: "/about" },
   { label: "Contact", path: "/contact" },
+  { label: "Blog", path: "/blog" },
 ];
 
 function Navbar() {

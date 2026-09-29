@@ -4,7 +4,7 @@ import properties from "../../data/properties";
 import PropertyCard from "../properties/PropertyCard";
 
 function FeaturedProperties() {
-  const featured = properties.filter((property) => property.featured);
+  const featured = properties.slice(0, 3);
 
   return (
     <section className="bg-[#f7f7f7] py-24 md:py-32">
@@ -27,6 +27,7 @@ function FeaturedProperties() {
             className="group inline-flex items-center gap-2 text-sm font-bold text-neutral-900"
           >
             View all properties
+
             <ArrowRight
               size={17}
               className="transition-transform group-hover:translate-x-1"

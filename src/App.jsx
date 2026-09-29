@@ -9,6 +9,7 @@ import Home from "./pages/Home";
 import Properties from "./pages/Properties";
 import PropertyDetails from "./pages/PropertyDetails";
 import About from "./pages/About";
+import Blog from "./pages/Blog";
 import Contact from "./pages/Contact";
 import Register from "./pages/Register";
 
@@ -74,6 +75,8 @@ function App() {
 
             <Route path="/about" element={<About />} />
 
+            <Route path="/blog" element={<Blog />} />
+
             <Route path="/contact" element={<Contact />} />
 
             <Route
@@ -89,7 +92,6 @@ function App() {
         </main>
 
         <Footer />
-
         <WhatsAppButton />
       </div>
     </BrowserRouter>

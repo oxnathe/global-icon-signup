@@ -36,7 +36,7 @@ function CEOSection() {
             <div className="mt-9 flex items-end justify-between gap-6 border-t border-white/10 pt-7">
               <div>
                 <p className="font-montserrat text-base font-bold">
-                  Precious Onyinyechi Ndukwe-Onwuka
+                  Precious Onyinyechi Ndukwe
                 </p>
 
                 <p className="mt-1 font-oswald text-[10px] uppercase tracking-[0.18em] text-white/40">
@@ -58,7 +58,7 @@ function CEOSection() {
               <div className="aspect-[4/5]">
                 <img
                   src="/images/ceo/ceo.jpeg"
-                  alt="[Precious Onyinyechi Ndukwe-Onwuka], Founder & CEO of Global Icon Realtors"
+                  alt="[Precious Onyinyechi Ndukwe], Founder & CEO of Global Icon Realtors"
                   className="h-full w-full object-cover"
                 />
               </div>
@@ -69,7 +69,7 @@ function CEOSection() {
                 </p>
 
                 <p className="mt-2 font-montserrat text-xl font-bold">
-                  Precious Onyinyechi Ndukwe-Onwuka
+                  Precious Onyinyechi Ndukwe
                 </p>
 
                 <p className="mt-1 text-xs text-white/50">

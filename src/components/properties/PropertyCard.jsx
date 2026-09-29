@@ -1,7 +1,7 @@
+import { useState } from "react";
 import { BedDouble, Bath, Maximize, MapPin, Phone } from "lucide-react";
 import { SocialIcon } from "react-social-icons";
 import { Link } from "react-router-dom";
-
 import { useCurrency } from "../../context/CurrencyContext";
 
 const NGN_PER_USD = 1330;
@@ -21,6 +21,8 @@ function formatPrice(price, currency) {
 function PropertyCard({ property }) {
   const { currency } = useCurrency();
 
+  const [activeImage, setActiveImage] = useState(0);
+
   const phoneNumber = "2347065114147";
 
   const whatsappMessage = encodeURIComponent(
@@ -29,34 +31,83 @@ function PropertyCard({ property }) {
 
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${whatsappMessage}`;
 
+  const images =
+    property.images?.length > 0
+      ? property.images
+      : property.image
+        ? [property.image]
+        : [];
+
   return (
     <article className="group overflow-hidden rounded-2xl border border-neutral-200 bg-white transition duration-300 hover:-translate-y-1 hover:shadow-xl">
-      <Link
-        to={`/properties/${property.id}`}
-        className="relative block aspect-[4/3] overflow-hidden"
-      >
-        <img
-          src={property.images[0]}
-          alt={property.title}
-          className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
-        />
+      {/* IMAGE GALLERY */}
+      <div className="relative">
+        <Link
+          to={`/properties/${property.id}`}
+          className="relative block aspect-[4/3] overflow-hidden"
+        >
+          {images.length > 0 ? (
+            <img
+              src={images[activeImage]}
+              alt={property.title}
+              className="h-full w-full object-cover transition duration-700 group-hover:scale-105"
+            />
+          ) : (
+            <div className="flex h-full w-full items-center justify-center bg-neutral-100 text-sm text-neutral-400">
+              No image available
+            </div>
+          )}
 
-        <div className="absolute left-4 top-4 rounded-full bg-white px-3 py-2 text-[9px] font-bold uppercase tracking-[0.15em] text-neutral-900">
-          {property.purpose}
-        </div>
+          {/* Purpose */}
+          <div className="absolute left-4 top-4 rounded-full bg-white px-3 py-2 text-[9px] font-bold uppercase tracking-[0.15em] text-neutral-900">
+            {property.purpose}
+          </div>
 
-        <div className="absolute bottom-4 left-4 rounded-full bg-black/75 px-3 py-2 text-[9px] font-bold uppercase tracking-[0.15em] text-white backdrop-blur-md">
-          {property.type}
-        </div>
-      </Link>
+          {/* Property Type */}
+          <div className="absolute bottom-4 left-4 rounded-full bg-black/75 px-3 py-2 text-[9px] font-bold uppercase tracking-[0.15em] text-white backdrop-blur-md">
+            {property.type}
+          </div>
 
+          {/* Image Counter */}
+          {images.length > 1 && (
+            <div className="absolute bottom-4 right-4 rounded-full bg-black/75 px-3 py-2 text-[9px] font-bold uppercase tracking-[0.15em] text-white backdrop-blur-md">
+              {activeImage + 1} / {images.length}
+            </div>
+          )}
+        </Link>
+
+        {/* THUMBNAILS */}
+        {images.length > 1 && (
+          <div className="flex gap-2 overflow-x-auto bg-white p-3">
+            {images.map((image, index) => (
+              <button
+                key={`${image}-${index}`}
+                type="button"
+                onClick={() => setActiveImage(index)}
+                className={`h-14 w-20 shrink-0 overflow-hidden rounded-lg border-2 transition duration-200 ${
+                  activeImage === index
+                    ? "border-[#F29925]"
+                    : "border-transparent opacity-70 hover:opacity-100"
+                }`}
+                aria-label={`View image ${index + 1}`}
+              >
+                <img
+                  src={image}
+                  alt={`${property.title} thumbnail ${index + 1}`}
+                  className="h-full w-full object-cover"
+                />
+              </button>
+            ))}
+          </div>
+        )}
+      </div>
+
+      {/* PROPERTY DETAILS */}
       <div className="p-5">
         <div className="flex items-start gap-2 text-neutral-400">
           <MapPin size={14} className="mt-0.5 shrink-0" />
 
-          <p className="text-xs">
-            {property.location}
-          </p>
+          <p className="text-xs">{property.location}</p>
         </div>
 
         <Link to={`/properties/${property.id}`}>
@@ -69,6 +120,7 @@ function PropertyCard({ property }) {
           {formatPrice(property.price, currency)}
         </p>
 
+        {/* PROPERTY FEATURES */}
         <div className="mt-5 flex flex-wrap gap-4 border-t border-neutral-100 pt-4 text-xs text-neutral-500">
           {property.bedrooms > 0 && (
             <span className="flex items-center gap-1.5">
@@ -90,7 +142,9 @@ function PropertyCard({ property }) {
           </span>
         </div>
 
+        {/* CONTACT ACTIONS */}
         <div className="mt-5 flex items-center gap-3 border-t border-neutral-100 pt-4">
+          {/* WhatsApp */}
           <a
             href={whatsappUrl}
             target="_blank"
@@ -111,6 +165,7 @@ function PropertyCard({ property }) {
             />
           </a>
 
+          {/* Call */}
           <a
             href="tel:+2347065114147"
             aria-label={`Call Global Icon Realtors about ${property.title}`}
@@ -120,6 +175,7 @@ function PropertyCard({ property }) {
             <Phone size={19} strokeWidth={2} />
           </a>
 
+          {/* View Property */}
           <Link
             to={`/properties/${property.id}`}
             className="ml-auto font-oswald text-[10px] font-bold uppercase tracking-[0.12em] text-neutral-500 transition hover:text-[#F29925]"
@@ -129,7 +185,6 @@ function PropertyCard({ property }) {
         </div>
       </div>
     </article>
-  );
+  )
 }
-
-export default PropertyCard;
+export default PropertyCard
