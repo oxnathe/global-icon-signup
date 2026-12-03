@@ -75,7 +75,7 @@ function Properties() {
       <section className="bg-[#090909] py-24 text-white md:py-32">
         <div className="mx-auto max-w-7xl px-5">
           <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F29925]">
-            Global Icon Properties
+            GlobalIcon Realtor Properties
           </p>
 
           <h1 className="mt-4 max-w-4xl font-oswald text-6xl uppercase leading-[0.9] md:text-8xl">

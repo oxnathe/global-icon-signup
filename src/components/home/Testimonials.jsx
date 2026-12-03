@@ -19,7 +19,7 @@ function Testimonials() {
         </h2>
 
         <p className="mx-auto mt-6 max-w-2xl text-sm leading-7 text-neutral-500">
-          Real client testimonials will be displayed here as Global Icon
+          Real client testimonials will be displayed here as GlobalIcon Realtor
           Realtors builds its verified collection of client experiences.
         </p>
       </div>

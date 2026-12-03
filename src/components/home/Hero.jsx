@@ -80,7 +80,7 @@ function Hero() {
       <div className="absolute inset-0">
         <img
           src="/images/hero/hero-property.webp"
-          alt="Global Icon Realtors Lagos skyline"
+          alt="GlobalIcon Realtor Lagos skyline"
           className="h-full w-full object-cover"
         />
 

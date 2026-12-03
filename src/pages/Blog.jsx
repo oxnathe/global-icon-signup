@@ -41,11 +41,18 @@ function Blog() {
         {/* ================================
             BLOG HERO
         ================================= */}
-        <section className="bg-[#080808] py-24 text-white md:py-32">
+        <section
+          className="relative overflow-hidden bg-[#080808] py-24 text-white md:py-32 bg-[position:center_50%] md:bg-[position:center_20%]"
+          style={{
+            backgroundImage: "linear-gradient(to right, rgba(8,8,8,0.86), rgba(8,8,8,0.55)), url('/images/hero/white.jpeg')",
+            backgroundSize: "cover",
+
+          }}
+        >
           <div className="mx-auto max-w-7xl px-5 sm:px-8 lg:px-10">
             <div className="max-w-4xl">
               <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F29925]">
-                Global Icon Journal
+                GlobalIcon Realtor Journal
               </p>
 
               <h1 className="mt-4 font-oswald text-6xl uppercase leading-[0.88] md:text-8xl">
@@ -113,12 +120,12 @@ function Blog() {
                     <div className="absolute inset-0 z-10 bg-black/25" />
 
                     {/* ================================
-                        GLOBAL ICON LOGO
+                        GlobalIcon Realtor LOGO
                     ================================= */}
                     <div className="absolute left-5 top-5 z-20">
                       <img
                         src="/logo.png"
-                        alt="Global Icon Realtors"
+                        alt="GlobalIcon Realtor"
                         className="block h-auto w-32 object-contain drop-shadow-2xl"
                       />
                     </div>
@@ -231,12 +238,12 @@ function Blog() {
               <div className="absolute inset-0 z-10 bg-gradient-to-t from-black/85 via-black/30 to-black/10" />
 
               {/* ==================================
-                  GLOBAL ICON LOGO
+                  GlobalIcon Realtor LOGO
               =================================== */}
               <div className="absolute left-5 top-5 z-20 md:left-8 md:top-7">
                 <img
                   src="/logo.png"
-                  alt="Global Icon Realtors"
+                  alt="GlobalIcon Realtor"
                   className="block h-auto w-36 object-contain drop-shadow-2xl md:w-44"
                 />
               </div>

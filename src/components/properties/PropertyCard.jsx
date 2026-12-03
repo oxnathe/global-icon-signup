@@ -26,7 +26,7 @@ function PropertyCard({ property }) {
   const phoneNumber = "2347065114147";
 
   const whatsappMessage = encodeURIComponent(
-    `Hello Global Icon Realtors, I'm interested in the ${property.title} in ${property.location}. Please send me more details.`
+    `Hello GlobalIcon Realtor, I'm interested in the ${property.title} in ${property.location}. Please send me more details.`
   );
 
   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${whatsappMessage}`;
@@ -168,7 +168,7 @@ function PropertyCard({ property }) {
           {/* Call */}
           <a
             href="tel:+2347065114147"
-            aria-label={`Call Global Icon Realtors about ${property.title}`}
+            aria-label={`Call GlobalIcon Realtor about ${property.title}`}
             title="Call Now"
             className="flex h-11 w-11 items-center justify-center rounded-full bg-[#071522] text-white transition duration-300 hover:scale-105 hover:bg-[#F29925] hover:text-black"
           >

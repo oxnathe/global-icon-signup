@@ -20,7 +20,7 @@ function CEOSection() {
 
             <div className="mt-8 max-w-xl space-y-5 text-sm leading-7 text-white/60 md:text-base">
               <p>
-                At Global Icon Realtors, we believe real estate is about more
+                At GlobalIcon Realtor, we believe real estate is about more
                 than buying and selling property. It is about creating
                 opportunities, building lasting relationships and helping
                 people make confident decisions about their future.
@@ -58,14 +58,14 @@ function CEOSection() {
               <div className="aspect-[4/5]">
                 <img
                   src="/images/ceo/ceo.jpeg"
-                  alt="[Precious Onyinyechi Ndukwe], Founder & CEO of Global Icon Realtors"
+                  alt="[Precious Onyinyechi Ndukwe], Founder & CEO of GlobalIcon Realtor"
                   className="h-full w-full object-cover"
                 />
               </div>
 
               <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-[#071522] via-[#071522]/60 to-transparent px-6 pb-6 pt-20">
                 <p className="font-oswald text-[10px] uppercase tracking-[0.2em] text-[#F29925]">
-                  Global Icon Realtors
+                  GlobalIcon Realtor
                 </p>
 
                 <p className="mt-2 font-montserrat text-xl font-bold">

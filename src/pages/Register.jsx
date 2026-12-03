@@ -15,7 +15,14 @@ import RegistrationForm from "../components/RegistrationForm";
 function Register() {
   return (
     <main>
-      <section className="relative overflow-hidden bg-black">
+      <section
+        className="relative overflow-hidden bg-black"
+        style={{
+          backgroundImage: "linear-gradient(to right, rgba(0,0,0,0.88), rgba(0,0,0,0.58)), url('/images/hero/hero-about.jpeg')",
+          backgroundSize: "cover",
+          backgroundPosition: "center 20%",
+        }}
+      >
         <div className="pointer-events-none absolute -bottom-60 -left-40 h-[500px] w-[500px] rounded-full border border-[#F29925]/10" />
 
         <div className="pointer-events-none absolute right-[25%] top-[25%] h-2 w-2 rounded-full bg-[#F29925]" />
@@ -31,7 +38,7 @@ function Register() {
                 <span className="h-1.5 w-1.5 rounded-full bg-[#F29925]" />
 
                 <span className="text-[9px] font-bold tracking-[0.22em] text-[#F29925]">
-                  WELCOME TO GLOBAL ICON
+                  WELCOME TO GlobalIcon Realtor
                 </span>
               </div>
 
@@ -106,7 +113,7 @@ function Register() {
                 <div className="absolute inset-20 flex items-center justify-center rounded-[30px] border border-white/10 bg-black/40">
                   <img
                     src="/logo.png"
-                    alt="Global Icon"
+                    alt="GlobalIcon Realtor"
                     className="w-56 brightness-0 invert"
                   />
                 </div>
@@ -136,7 +143,7 @@ function Register() {
                   className="absolute -bottom-4 left-2 rounded-2xl border border-white/10 bg-white/10 px-5 py-4 backdrop-blur-xl"
                 >
                   <p className="text-[9px] font-bold tracking-[0.2em] text-[#F29925]">
-                    GLOBAL ICON
+                    GlobalIcon Realtor
                   </p>
 
                   <p className="mt-1 text-sm font-semibold text-white">
@@ -205,7 +212,7 @@ function Register() {
             </p>
 
             <h2 className="mt-4 font-oswald text-4xl uppercase leading-tight text-neutral-950 md:text-6xl">
-              Start your Global Icon journey
+              Start your GlobalIcon Realtor journey
             </h2>
 
             <p className="mx-auto mt-4 max-w-xl text-sm leading-7 text-neutral-500">
@@ -238,12 +245,12 @@ function Register() {
             }}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Follow Global Icon on Instagram"
+            aria-label="Follow GlobalIcon Realtor on Instagram"
           />
         </div>
 
         <div className="mx-auto mt-10 max-w-7xl border-t border-white/10 pt-6 text-[10px] text-white/25">
-          © {new Date().getFullYear()} Global Icon. All rights reserved.
+          Â© {new Date().getFullYear()} GlobalIcon Realtor. All rights reserved.
         </div>
       </section>
     </main>

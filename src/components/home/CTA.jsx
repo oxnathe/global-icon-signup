@@ -22,7 +22,7 @@ function CTA() {
             to="/contact"
             className="group inline-flex shrink-0 items-center gap-3 rounded-xl bg-black px-7 py-4 text-sm font-bold text-white transition hover:bg-neutral-900"
           >
-            Contact Global Icon
+            Contact GlobalIcon Realtor
             <ArrowRight
               size={17}
               className="transition-transform group-hover:translate-x-1"

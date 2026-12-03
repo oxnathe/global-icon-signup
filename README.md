@@ -1,6 +1,6 @@
-# Global Icon
+# GlobalIcon Realtor
 
-A responsive programme registration website built for **Global Icon Realtors**.
+A responsive programme registration website built for **GlobalIcon Realtor**.
 
 ### Built With
 

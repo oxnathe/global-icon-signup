@@ -7,7 +7,7 @@ const blogPosts = [
       "A practical guide to understanding property investment and making informed decisions when buying real estate.",
     category: "Property Investment",
     date: "September 30, 2026",
-    author: "Global Icon Realtors",
+    author: "GlobalIcon Realtor",
     image: "/images/blog/blog-1.jpg",
 
     content: `
@@ -16,7 +16,7 @@ const blogPosts = [
       Before making a purchase, it is important to understand the property,
       the location, the market and the potential value of the investment.
 
-      At Global Icon Realtors, we believe that better information leads to
+      At GlobalIcon Realtor, we believe that better information leads to
       better property decisions.
 
       In this article, we will explore the key things you should consider
@@ -32,7 +32,7 @@ const blogPosts = [
       "Location, property type, value and long-term potential are some of the key things to consider before acquiring a property.",
     category: "Real Estate",
     date: "Coming Soon",
-    author: "Global Icon Realtors",
+    author: "GlobalIcon Realtor",
     image: "/images/blog/blog-2.jpg",
 
     content: `
@@ -55,7 +55,7 @@ const blogPosts = [
       "Explore some of the factors that shape property opportunities across different areas of Lagos.",
     category: "Market Insights",
     date: "Coming Soon",
-    author: "Global Icon Realtors",
+    author: "GlobalIcon Realtor",
     image: "/images/blog/blog-3.jpg",
 
     content: `

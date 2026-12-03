@@ -96,7 +96,7 @@ function Navbar() {
             closeMobileMenu();
             handlePageTop();
           }}
-          aria-label="Global Icon Realtors home"
+          aria-label="GlobalIcon Realtor home"
           className="shrink-0"
         >
           <BrandLogo />

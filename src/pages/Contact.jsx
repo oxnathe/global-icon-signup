@@ -8,7 +8,7 @@ function Contact() {
         <div className="mx-auto max-w-7xl px-5">
           <div className="max-w-3xl">
             <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F29925]">
-              Contact Global Icon
+              Contact GlobalIcon Realtor
             </p>
 
             <h1 className="mt-4 font-oswald text-6xl uppercase leading-[0.88] md:text-8xl">

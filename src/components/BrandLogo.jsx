@@ -11,7 +11,7 @@ export default function BrandLogo({ dark = false }) {
     >
       <img
         src="/logo.png"
-        alt="Global Icon"
+        alt="GlobalIcon Realtor"
         className={`h-12 w-auto object-contain ${
           dark ? "brightness-0 invert" : ""
         }`}

@@ -95,7 +95,7 @@ export default function RegistrationForm() {
       );
 
       console.log(
-        "GLOBAL ICON REGISTRATION:",
+        "GlobalIcon Realtor REGISTRATION:",
         registrationData
       );
 
@@ -165,7 +165,7 @@ export default function RegistrationForm() {
         </p>
 
         <h2 className="mt-3 font-montserrat text-3xl font-extrabold tracking-tight text-neutral-950 md:text-4xl">
-          Welcome to Global Icon
+          Welcome to GlobalIcon Realtor
         </h2>
 
         <p className="mx-auto mt-4 max-w-lg text-sm leading-7 text-neutral-500">
@@ -227,7 +227,7 @@ export default function RegistrationForm() {
         </div>
 
         <h2 className="mt-4 font-montserrat text-2xl font-extrabold tracking-tight text-neutral-950 md:text-3xl">
-          Register for Global Icon
+          Register for GlobalIcon Realtor
         </h2>
 
         <p className="mt-2 max-w-lg text-sm leading-6 text-neutral-500">
@@ -326,7 +326,7 @@ export default function RegistrationForm() {
           />
 
           <span className="text-xs leading-5 text-neutral-500">
-            I agree to Global Icon's{" "}
+            I agree to GlobalIcon Realtor's{" "}
             <a
               href="#terms"
               className="font-semibold text-neutral-900 underline decoration-[#F29925] underline-offset-2"

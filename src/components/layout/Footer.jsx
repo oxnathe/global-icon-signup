@@ -34,7 +34,7 @@ function Footer() {
               className="inline-block"
             >
               <span className="font-oswald text-3xl font-semibold uppercase tracking-tight">
-                Global Icon
+                GlobalIcon Realtor
                 <span className="text-[#F29925]"> Realtors</span>
               </span>
             </Link>
@@ -51,7 +51,7 @@ function Footer() {
                 href={instagramGroupUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Global Icon Realtors Group on Instagram"
+                aria-label="GlobalIcon Realtor Group on Instagram"
                 title="Instagram"
                 className="transition hover:scale-105"
               >
@@ -71,7 +71,7 @@ function Footer() {
                 href={instagramUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Global Icon Realtor on Instagram"
+                aria-label="GlobalIcon Realtor Realtor on Instagram"
                 title="Instagram"
                 className="transition hover:scale-105"
               >
@@ -91,7 +91,7 @@ function Footer() {
                 href={youtubeUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Global Icon Realtor on YouTube"
+                aria-label="GlobalIcon Realtor Realtor on YouTube"
                 title="YouTube"
                 className="transition hover:scale-105"
               >
@@ -109,7 +109,7 @@ function Footer() {
               {/* Email */}
               <a
                 href={emailUrl}
-                aria-label="Email Global Icon Realtors"
+                aria-label="Email GlobalIcon Realtor"
                 title="Email"
                 className="flex h-8 w-8 items-center justify-center rounded-full bg-[#F29925] transition hover:scale-105 hover:bg-white"
               >
@@ -269,7 +269,7 @@ function Footer() {
         {/* COPYRIGHT */}
         <div className="mt-14 border-t border-white/10 pt-6">
           <p className="text-[10px] text-white/30">
-            © {new Date().getFullYear()} Global Icon Realtors. All rights
+            © {new Date().getFullYear()} GlobalIcon Realtor. All rights
             reserved.
           </p>
         </div>

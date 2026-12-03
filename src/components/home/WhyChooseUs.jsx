@@ -16,7 +16,7 @@ function WhyChooseUs() {
         <div className="grid gap-14 lg:grid-cols-[1fr_1fr] lg:items-center">
           <div>
             <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F29925]">
-              Why Global Icon
+              Why GlobalIcon Realtor
             </p>
 
             <h2 className="mt-4 font-oswald text-5xl uppercase leading-[0.92] md:text-7xl">
