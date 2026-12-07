@@ -13,6 +13,7 @@ function Properties() {
   const searchQuery = searchParams.get("search") || "";
   const urlPurpose = searchParams.get("purpose") || "";
   const urlType = searchParams.get("type") || "";
+  const urlLocation = searchParams.get("location") || "";
 
   const [filters, setFilters] = useState({
     purpose:
@@ -24,7 +25,7 @@ function Properties() {
             ? "Shortlet"
             : "",
     type: urlType,
-    location: "",
+    location: urlLocation,
   });
 
   const filteredProperties = useMemo(() => {
@@ -36,11 +37,29 @@ function Properties() {
         property.purpose.toLowerCase() ===
           filters.purpose.toLowerCase();
 
+      const typeAliases = {
+        Apartments: ["apartment"],
+        Duplexes: [
+          "duplex",
+          "detached duplex",
+          "terrace duplex",
+        ],
+        Terraces: ["terrace", "terrace duplex"],
+        Townhouses: ["townhouse", "townhouses"],
+        Bungalows: ["bungalow", "bungalows"],
+        Land: ["land"],
+        Commercial: ["commercial"],
+      };
+
+      const selectedTypes = typeAliases[filters.type];
+
       const matchesType =
         !filters.type ||
         filters.type === "All Properties" ||
-        property.type.toLowerCase() ===
-          filters.type.toLowerCase();
+        (selectedTypes
+          ? selectedTypes.includes(property.type.trim().toLowerCase())
+          : property.type.trim().toLowerCase() ===
+            filters.type.trim().toLowerCase());
 
       const searchableText = [
         property.title,

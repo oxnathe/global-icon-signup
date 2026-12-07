@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+﻿import { ArrowUpRight } from "lucide-react";
 import { Link } from "react-router-dom";
 
 const types = [
@@ -15,16 +15,20 @@ const types = [
     description: "Stylish family residences in strategic locations.",
   },
   {
+    name: "Townhouses",
+    description: "Modern multi-level homes designed for space and comfort.",
+  },
+  {
+    name: "Bungalows",
+    description: "Comfortable single-storey homes for relaxed living.",
+  },
+  {
     name: "Land",
     description: "Land opportunities for development and investment.",
   },
   {
     name: "Commercial",
     description: "Property solutions for business and enterprise.",
-  },
-  {
-    name: "Luxury",
-    description: "Exceptional properties for premium living.",
   },
 ];
 

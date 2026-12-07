@@ -1,13 +1,31 @@
 import { ArrowRight, MapPin } from "lucide-react";
 import { Link } from "react-router-dom";
 
-const locations = [
-  "Lekki",
-  "Ikoyi",
-  "Victoria Island",
-  "Ajah",
-  "Chevron",
-  "Yaba",
+const locationGroups = [
+  {
+    name: "Island",
+    locations: [
+      "Victoria Island",
+      "Banana Island",
+      "Ikoyi",
+      "Lekki Phase 1",
+      "Lekki Phase 2",
+      "Ajah",
+      "Epe",
+    ],
+  },
+  {
+    name: "Mainland",
+    locations: [
+      "Ikeja GRA",
+      "Magodo",
+      "Omole",
+      "Yaba",
+      "Gbagada",
+      "Maryland",
+      "Surulere",
+    ],
+  },
 ];
 
 function Locations() {
@@ -32,29 +50,39 @@ function Locations() {
             </p>
           </div>
 
-          <div className="grid border-l border-t border-white/10 sm:grid-cols-2">
-            {locations.map((location) => (
-              <Link
-                key={location}
-                to={`/properties?location=${encodeURIComponent(location)}`}
-                className="group flex min-h-[145px] items-end justify-between border-b border-r border-white/10 p-6 transition hover:bg-white/[0.04]"
-              >
-                <div>
-                  <MapPin
-                    size={17}
-                    className="mb-7 text-[#F29925]"
-                  />
+          <div className="grid gap-10 sm:grid-cols-2">
+            {locationGroups.map((group) => (
+              <div key={group.name}>
+                <h3 className="mb-4 font-oswald text-2xl uppercase tracking-wide text-[#F29925]">
+                  {group.name}
+                </h3>
 
-                  <h3 className="font-montserrat text-lg font-bold">
-                    {location}
-                  </h3>
+                <div className="border-l border-t border-white/10">
+                  {group.locations.map((location) => (
+                    <Link
+                      key={location}
+                      to={`/properties?location=${encodeURIComponent(location)}`}
+                      className="group flex min-h-[76px] items-center justify-between gap-3 border-b border-r border-white/10 px-4 py-4 transition hover:bg-white/[0.04] sm:px-5"
+                    >
+                      <div className="flex items-center gap-3">
+                        <MapPin
+                          size={16}
+                          className="shrink-0 text-[#F29925]"
+                        />
+
+                        <span className="font-montserrat text-sm font-bold">
+                          {location}
+                        </span>
+                      </div>
+
+                      <ArrowRight
+                        size={17}
+                        className="shrink-0 text-white/30 transition group-hover:translate-x-1 group-hover:text-[#F29925]"
+                      />
+                    </Link>
+                  ))}
                 </div>
-
-                <ArrowRight
-                  size={18}
-                  className="text-white/30 transition group-hover:translate-x-1 group-hover:text-[#F29925]"
-                />
-              </Link>
+              </div>
             ))}
           </div>
         </div>

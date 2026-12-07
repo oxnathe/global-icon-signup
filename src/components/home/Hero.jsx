@@ -16,11 +16,13 @@ const purposes = ["Shortlet", "Buy", "Rent / Lease"];
 
 const propertyTypes = [
   "All Properties",
-  "Apartment",
-  "Detached Duplex",
-  "Duplex",
-  "Terrace",
+  "Apartments",
+  "Duplexes",
+  "Terraces",
+  "Townhouses",
+  "Bungalows",
   "Land",
+  "Commercial",
 ];
 
 const awards = [

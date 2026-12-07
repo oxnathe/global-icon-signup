@@ -12,6 +12,7 @@ function PropertyFilters({ filters, onChange }) {
           <option value="">Any Purpose</option>
           <option value="For Sale">For Sale</option>
           <option value="For Rent">For Rent</option>
+          <option value="Shortlet">Shortlet</option>
         </select>
 
         <select
@@ -22,10 +23,11 @@ function PropertyFilters({ filters, onChange }) {
           className="h-12 rounded-xl border border-neutral-200 bg-neutral-50 px-4 text-sm outline-none focus:border-[#F29925]"
         >
           <option value="">Any Property Type</option>
-          <option value="Apartment">Apartment</option>
-          <option value="Detached Duplex">Detached Duplex</option>
-          <option value="Duplex">Duplex</option>
-          <option value="Terrace">Terrace</option>
+          <option value="Apartments">Apartments</option>
+          <option value="Duplexes">Duplexes</option>
+          <option value="Terraces">Terraces</option>
+          <option value="Townhouses">Townhouses</option>
+          <option value="Bungalows">Bungalows</option>
           <option value="Land">Land</option>
           <option value="Commercial">Commercial</option>
         </select>

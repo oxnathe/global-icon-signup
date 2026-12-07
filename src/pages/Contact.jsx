@@ -4,7 +4,14 @@ function Contact() {
   return (
     <section className="bg-[#080808] text-white">
       {/* CONTACT HERO */}
-      <div className="py-24 md:py-32">
+      <div className="relative isolate overflow-hidden py-24 md:py-32">
+        <img
+          src="/images/hero/whiteFav.jpg"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+        />
+        <div className="absolute inset-0 -z-10 bg-black/65" />
         <div className="mx-auto max-w-7xl px-5">
           <div className="max-w-3xl">
             <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F29925]">
