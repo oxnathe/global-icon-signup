@@ -1,4 +1,4 @@
-import { useMemo, useState } from "react";
+﻿import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 
 import properties from "../data/properties";
@@ -91,8 +91,15 @@ function Properties() {
 
   return (
     <>
-      <section className="bg-[#090909] py-24 text-white md:py-32">
-        <div className="mx-auto max-w-7xl px-5">
+      <section className="relative isolate overflow-hidden bg-[#090909] py-24 text-white md:py-32">
+        <img
+          src="/images/hero/chioma.jpg"
+          alt=""
+          aria-hidden="true"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+        />
+        <div className="absolute inset-0 -z-10 bg-black/65" />
+        <div className="relative z-10 mx-auto max-w-7xl px-5">
           <p className="text-[10px] font-bold uppercase tracking-[0.22em] text-[#F29925]">
             GlobalIcon Realtor Properties
           </p>
