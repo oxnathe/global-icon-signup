@@ -22,6 +22,8 @@ function Footer() {
 
   const youtubeUrl = "https://www.youtube.com/@globaliconrealtor";
 
+  const facebookUrl = "https://www.facebook.com/share/1KMmCBCxRx/";
+
   return (
     <footer className="bg-[#080808] text-white">
       <div className="mx-auto max-w-7xl px-5 py-16">
@@ -86,6 +88,25 @@ function Footer() {
                 />
               </a>
 
+              {/* Facebook */}
+              <a
+                href={facebookUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="GlobalIcon Realtor on Facebook"
+                title="Facebook"
+                className="transition hover:scale-105"
+              >
+                <SocialIcon
+                  url={facebookUrl}
+                  bgColor="#1877F2"
+                  fgColor="#ffffff"
+                  style={{
+                    width: 32,
+                    height: 32,
+                  }}
+                />
+              </a>
               {/* YouTube */}
               <a
                 href={youtubeUrl}
@@ -117,34 +138,6 @@ function Footer() {
                   size={17}
                   className="text-black"
                 />
-              </a>
-            </div>
-
-            {/* SOCIAL / CONTACT TEXT */}
-            <div className="mt-4 flex flex-col gap-2 text-xs text-white/45">
-              <a
-                href={instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="transition hover:text-[#F29925]"
-              >
-                @globaliconrealtor
-              </a>
-
-              <a
-                href={instagramGroupUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="transition hover:text-[#F29925]"
-              >
-                @globaliconrealtorsgroup
-              </a>
-
-              <a
-                href={emailUrl}
-                className="transition hover:text-[#F29925]"
-              >
-                globaliconrealtorsgroup@gmail.com
               </a>
             </div>
           </div>

@@ -1,4 +1,4 @@
-﻿import { useMemo, useState } from "react";
+import { useMemo, useState } from "react";
 import { useSearchParams } from "react-router-dom";
 
 import properties from "../data/properties";
@@ -91,12 +91,12 @@ function Properties() {
 
   return (
     <>
-      <section className="relative isolate overflow-hidden bg-[#090909] py-24 text-white md:py-32">
+      <section className="relative isolate overflow-hidden bg-[#090909] py-24 text-white md:py-32 md:min-h-[600px] lg:min-h-[700px] md:flex md:items-center">
         <img
           src="/images/hero/chioma.jpg"
           alt=""
           aria-hidden="true"
-          className="absolute inset-0 -z-20 h-full w-full object-cover object-center"
+          className="absolute inset-0 -z-20 h-full w-full object-cover object-center md:object-top"
         />
         <div className="absolute inset-0 -z-10 bg-black/65" />
         <div className="relative z-10 mx-auto max-w-7xl px-5">
