@@ -52,6 +52,23 @@ function Contact() {
               </p>
             </a>
 
+            {/* LEKKI PHASE 1 OFFICE */}
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=16A%20Aliu%20Animashaun%20Avenue%2C%20Lekki%20Phase%201%2C%20Lagos%2C%20Nigeria"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-2xl border border-neutral-200 bg-white p-7 transition hover:-translate-y-1 hover:shadow-lg"
+            >
+              <MapPin className="text-[#F29925]" size={23} />
+
+              <h2 className="mt-8 font-montserrat font-bold">
+                Lekki Phase 1 Office
+              </h2>
+
+              <p className="mt-2 text-sm leading-6 text-neutral-500">
+                16A Aliu Animashaun Avenue, Lekki Phase 1, Lagos.
+              </p>
+            </a>
             {/* AJAH OFFICE */}
             <a
               href="https://www.google.com/maps/search/?api=1&query=Benedict%20Nwachukwu%20Avenue%2C%20Ogombo%20Road%2C%20Ajah%2C%20Lagos%2C%20Nigeria"
@@ -70,23 +87,6 @@ function Contact() {
               </p>
             </a>
 
-            {/* LEKKI PHASE 1 OFFICE */}
-            <a
-              href="https://www.google.com/maps/search/?api=1&query=16A%20Aliu%20Animashaun%20Avenue%2C%20Lekki%20Phase%201%2C%20Lagos%2C%20Nigeria"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-2xl border border-neutral-200 bg-white p-7 transition hover:-translate-y-1 hover:shadow-lg"
-            >
-              <MapPin className="text-[#F29925]" size={23} />
-
-              <h2 className="mt-8 font-montserrat font-bold">
-                Lekki Phase 1 Office
-              </h2>
-
-              <p className="mt-2 text-sm leading-6 text-neutral-500">
-                16A Aliu Animashaun Avenue, Lekki Phase 1, Lagos.
-              </p>
-            </a>
             {/* EMAIL */}
             <a
               href="mailto:globaliconrealtorsgroup@gmail.com"
